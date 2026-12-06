@@ -1,0 +1,15 @@
+{
+  "name": "conecta",
+  "version": "1.0.0",
+  "description": "Conecta: inicio de sesión y recuperación de cuenta claros, seguros y accesibles. Proyecto de Diseño de Productos y Servicios (UTP).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node test/flujos.test.js",
+    "demo": "node --disable-warning=ExperimentalWarning demo.js"
+  },
+  "engines": {
+    "node": ">=22.13.0 <25"
+  },
+  "license": "MIT"
+}
